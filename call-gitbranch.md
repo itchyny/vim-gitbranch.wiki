@@ -1,5 +1,3 @@
-Welcome to the vim-gitbranch wiki!
-
 ### Unlocking the mysteries of a vim function ...
 
 Hello itchyny,
