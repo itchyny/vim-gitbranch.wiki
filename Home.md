@@ -10,4 +10,4 @@ Would you be so kind as to give a brief explanation of how to implement the func
 
 How can I call this function, is is possible to make the git branch name appear in lightline?
 
-Thank you for your kind consideration, and any posible esteemed advice.
+Thank you for your kind consideration and should you see fit; Any consequent advice.
