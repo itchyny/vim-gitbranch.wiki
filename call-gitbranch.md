@@ -9,3 +9,7 @@ Would you be so kind as to give a brief explanation of how to implement the func
 How can I call this function, is is possible to make the git branch name appear in lightline?
 
 Thank you for your kind consideration and should you see fit; Any consequent advice.
+
+
+
+Please open a new issue at https://github.com/itchyny/vim-gitbranch/issues/new. I'll answer to your question in the issue. Wiki is not the place.
